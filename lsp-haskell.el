@@ -54,7 +54,7 @@ Ensure the plugin is enabled."
 (defcustom-lsp lsp-haskell-check-project
   t
   "Whether to typecheck the entire project on load.
-It could lead to bad perfomance in large projects."
+It could lead to bad performance in large projects."
   :group 'lsp-haskell
   :type 'boolean
   :lsp-path "haskell.checkProject")
